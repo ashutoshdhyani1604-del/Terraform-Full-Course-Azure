@@ -13,8 +13,7 @@ variable "environment" {
     type = string
     description = "the env type"
     default = "staging"
-  
-}
+  }
 
 2) we created terraform.tfvars file (2nd priority)
 environment="demo"
