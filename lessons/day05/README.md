@@ -18,5 +18,5 @@ variable "environment" {
 2) we created terraform.tfvars file (2nd priority)
 environment="demo"
 
-3)Highest Priority
+3) Highest Priority
 tf apply -var=environment=dev
