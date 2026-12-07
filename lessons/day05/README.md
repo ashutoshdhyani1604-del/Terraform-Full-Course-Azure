@@ -53,3 +53,10 @@ If all three of your methods are used together:
 The result is **`dev`**. Remove the `-var` and it becomes `demo`. Remove the tfvars file as well and it becomes `staging`.
 
 **Quick memory trick:** the closer a value is to you at the moment you run the command, the stronger it is. A typed command beats a file, and a file beats the built-in default.
+
+
+
+
+
+##Local
+similar to variable but this is not used much 
