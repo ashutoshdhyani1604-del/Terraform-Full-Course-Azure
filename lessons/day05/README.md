@@ -6,3 +6,18 @@
 - Test the variable precedence by passing the variables in different ways: tfvars file, environment variables, default, etc.
 - Create a local variable with a tag called common_tags with values as env=dev, lob=banking, stage=alpha, and use the local variable in the tags section of main.tf
 - Create an output variable to print the storage account name
+
+## Multiple ways to pass value to variable
+1) This has min priority
+variable "environment" {
+    type = string
+    description = "the env type"
+    default = "staging"
+  
+}
+
+2) we created terraform.tfvars file (2nd priority)
+environment="demo"
+
+3)Highest Priority
+tf apply -var=environment=dev
