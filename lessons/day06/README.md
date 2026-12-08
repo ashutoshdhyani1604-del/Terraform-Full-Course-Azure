@@ -9,3 +9,7 @@
 - variables.tf
 - terraform.tfvars
 - output.tf
+
+files are executed in alphabetical order so to avoid that we create dependency:-
+1) Implicit dependency - we use storage account we give resource group name from resource group we created
+2) Explicit dependency - we define depends_on  (avoid this)
